@@ -61,7 +61,6 @@ online-retail-sales-analysis/
 - Data querying and filtering.
 - Aggregate functions.
 - GROUP BY and ORDER BY.
-- Joins and subqueries (where applicable).
 - Business-focused analytical queries.
 
 ### 3. Power BI – Interactive Dashboard
