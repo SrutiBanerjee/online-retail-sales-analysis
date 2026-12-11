@@ -11,7 +11,6 @@ The objective is to explore retail sales data, understand customer purchasing be
 - **Python:** Data cleaning, data exploration, analysis, and visualisation.
 - **SQL:** Data querying, aggregation, and business analysis.
 - **Power BI:** Interactive dashboard development and data visualisation.
-- **Jupyter Notebook:** Python analysis environment.
 
 ## Project Structure
 
