@@ -83,7 +83,7 @@ online-retail-sales-analysis/
 - Average Revenue per Customer
 
 ## 📊 Dashboard Preview
-![Online Retail Sales Dashboard](Dashboard Image.png)
+![Online Retail Sales Dashboard](Dashboard%20Image.png)
 
 ## Key Business Insights
 
