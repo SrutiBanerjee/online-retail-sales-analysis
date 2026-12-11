@@ -82,9 +82,8 @@ online-retail-sales-analysis/
 - Average Order Value
 - Average Revenue per Customer
 
-## Dashboard Preview
-
-The interactive Power BI report and exported PDF are available in the `PowerBI` and `Dashboard_PDF` folders.
+## 📊 Dashboard Preview
+![Online Retail Sales Dashboard](Dashboard Image.png)
 
 ## Key Business Insights
 
